@@ -6,13 +6,13 @@
 /*   By: yikoubaz <yikoubaz@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/16 08:32:35 by yikoubaz          #+#    #+#             */
-/*   Updated: 2025/11/03 09:06:47 by yikoubaz         ###   ########.fr       */
+/*   Updated: 2026/02/01 17:35:41 by yikoubaz         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-int	ft_strncmp(const char *s1, const char *s2, size_t n)
+int	ft_strncmp(char *s1, char *s2, size_t n)
 {
 	size_t	i;
 

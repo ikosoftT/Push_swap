@@ -6,13 +6,13 @@
 /*   By: yikoubaz <yikoubaz@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/01/18 11:22:15 by yikoubaz          #+#    #+#             */
-/*   Updated: 2026/01/26 06:43:35 by yikoubaz         ###   ########.fr       */
+/*   Updated: 2026/01/31 11:02:12 by yikoubaz         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
 
-void	rotate(t_list **stack)
+static void	rotate(t_list **stack)
 {
 	t_list	*first;
 	t_list	*last;

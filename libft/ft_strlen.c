@@ -6,13 +6,13 @@
 /*   By: yikoubaz <yikoubaz@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/15 10:24:57 by yikoubaz          #+#    #+#             */
-/*   Updated: 2025/10/27 04:00:48 by yikoubaz         ###   ########.fr       */
+/*   Updated: 2026/02/01 16:18:10 by yikoubaz         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-size_t	ft_strlen(const char *s)
+size_t	ft_strlen(char *s)
 {
 	size_t	count;
 

@@ -6,13 +6,13 @@
 /*   By: yikoubaz <yikoubaz@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/11/01 05:59:17 by yikoubaz          #+#    #+#             */
-/*   Updated: 2026/01/26 07:52:02 by yikoubaz         ###   ########.fr       */
+/*   Updated: 2026/02/02 23:26:29 by yikoubaz         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-static size_t	ft_count_words(const char *s, char c)
+static size_t	ft_count_words(char *s, char c)
 {
 	size_t	count;
 	int		in_word;
@@ -52,7 +52,7 @@ static int	ft_alloc_word(char **strs, size_t idx, size_t len)
 	return (0);
 }
 
-static int	ft_fill(char **strs, char const *s, char c)
+static int	ft_fill(char **strs, char *s, char c)
 {
 	size_t	len;
 	size_t	idx;
@@ -77,7 +77,7 @@ static int	ft_fill(char **strs, char const *s, char c)
 	return (0);
 }
 
-char	**ft_split(char const *s, char c)
+char	**ft_split(char *s, char c)
 {
 	size_t	words;
 	char	**strs;

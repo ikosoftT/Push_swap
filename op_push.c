@@ -6,13 +6,13 @@
 /*   By: yikoubaz <yikoubaz@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/01/18 09:37:53 by yikoubaz          #+#    #+#             */
-/*   Updated: 2026/01/26 06:38:41 by yikoubaz         ###   ########.fr       */
+/*   Updated: 2026/01/31 11:01:53 by yikoubaz         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
 
-void	ft_push(t_list **src, t_list **dest)
+static void	ft_push(t_list **src, t_list **dest)
 {
 	t_list	*tmp;
 

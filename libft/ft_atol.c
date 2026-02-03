@@ -6,7 +6,7 @@
 /*   By: yikoubaz <yikoubaz@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/21 19:56:33 by yikoubaz          #+#    #+#             */
-/*   Updated: 2026/01/26 09:20:14 by yikoubaz         ###   ########.fr       */
+/*   Updated: 2026/02/03 16:13:53 by yikoubaz         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -34,6 +34,8 @@ long	ft_atol(const char *nptr)
 	}
 	while (*nptr >= '0' && *nptr <= '9')
 	{
+		if (cv > (LONG_MAX - (*nptr - 48)) / 10)
+			return (LONG_MAX);
 		cv = (cv * 10) + (*nptr - 48);
 		nptr++;
 	}

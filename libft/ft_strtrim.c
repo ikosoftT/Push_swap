@@ -6,13 +6,13 @@
 /*   By: yikoubaz <yikoubaz@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/17 10:44:06 by yikoubaz          #+#    #+#             */
-/*   Updated: 2025/10/30 15:59:35 by yikoubaz         ###   ########.fr       */
+/*   Updated: 2026/02/01 17:30:18 by yikoubaz         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-static int	ft_is_set(char c, const char *set)
+static int	ft_is_set(char c, char *set)
 {
 	while (*set)
 	{
@@ -23,7 +23,7 @@ static int	ft_is_set(char c, const char *set)
 	return (0);
 }
 
-static char	*check(const char *s1, const char *set)
+static char	*check(char *s1, char *set)
 {
 	if (!s1 || !set)
 		return (NULL);
@@ -32,7 +32,7 @@ static char	*check(const char *s1, const char *set)
 	return (0);
 }
 
-char	*ft_strtrim(const char *s1, const char *set)
+char	*ft_strtrim(char *s1, char *set)
 {
 	size_t	str;
 	size_t	end;

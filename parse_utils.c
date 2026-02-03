@@ -6,7 +6,7 @@
 /*   By: yikoubaz <yikoubaz@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/01/16 15:52:50 by yikoubaz          #+#    #+#             */
-/*   Updated: 2026/01/26 07:14:34 by yikoubaz         ###   ########.fr       */
+/*   Updated: 2026/01/31 15:18:43 by yikoubaz         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -40,8 +40,8 @@ int	is_valid(char *arg)
 
 char	*join_all(int argc, char **argv)
 {
-	char	*tmp;
 	char	*joined;
+	char	*tmp;
 	int		i;
 
 	joined = ft_strdup("");

@@ -6,13 +6,13 @@
 /*   By: yikoubaz <yikoubaz@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/15 18:12:39 by yikoubaz          #+#    #+#             */
-/*   Updated: 2025/10/27 04:07:31 by yikoubaz         ###   ########.fr       */
+/*   Updated: 2026/02/01 17:25:01 by yikoubaz         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-size_t	ft_strlcat(char *dst, const char *src, size_t dstsize)
+size_t	ft_strlcat(char *dst, char *src, size_t dstsize)
 {
 	size_t	d_len;
 	size_t	s_len;

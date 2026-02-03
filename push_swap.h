@@ -6,7 +6,7 @@
 /*   By: yikoubaz <yikoubaz@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/01/15 22:44:01 by yikoubaz          #+#    #+#             */
-/*   Updated: 2026/01/26 07:19:10 by yikoubaz         ###   ########.fr       */
+/*   Updated: 2026/02/02 18:02:51 by yikoubaz         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,7 +14,6 @@
 
 # define PUSH_SWAP_H
 
-# include <stdio.h>
 # include "libft/libft.h"
 
 t_list	*parse_logic(int argc, char **argv);
@@ -26,11 +25,6 @@ int		check_empty(int argc, char **argv);
 int		is_valid(char *arg);
 
 void	create_stack(t_list **top, long value, char **spl);
-
-void	ft_swap(t_list **stack);
-void	ft_push(t_list **src, t_list **dest);
-void	reverse_rotate(t_list **stack);
-void	rotate(t_list **stack);
 
 void	pb(t_list **stack_a, t_list **stack_b);
 void	pa(t_list **stack_b, t_list **stack_a);
@@ -47,7 +41,6 @@ void	rra(t_list **stack_a);
 void	rrb(t_list **stack_b);
 void	rrr(t_list **stack_a, t_list **stack_b);
 
-void	print_stack(t_list *top);
 void	clear_stack(t_list **top);
 int		check_dup(t_list *top);
 int		is_sorted(t_list **stack);

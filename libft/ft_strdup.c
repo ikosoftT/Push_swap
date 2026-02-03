@@ -6,13 +6,13 @@
 /*   By: yikoubaz <yikoubaz@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/16 12:06:42 by yikoubaz          #+#    #+#             */
-/*   Updated: 2025/10/27 04:27:07 by yikoubaz         ###   ########.fr       */
+/*   Updated: 2026/02/01 16:17:50 by yikoubaz         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include  "libft.h"
 
-char	*ft_strdup(const char *s)
+char	*ft_strdup(char *s)
 {
 	char	*new_str;
 	size_t	i;

@@ -6,13 +6,13 @@
 /*   By: yikoubaz <yikoubaz@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/16 21:41:04 by yikoubaz          #+#    #+#             */
-/*   Updated: 2025/10/29 23:37:52 by yikoubaz         ###   ########.fr       */
+/*   Updated: 2026/02/01 17:26:58 by yikoubaz         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-char	*ft_substr(char const *s, unsigned int start, size_t len)
+char	*ft_substr(char *s, unsigned int start, size_t len)
 {
 	size_t	s_len;
 	size_t	i;

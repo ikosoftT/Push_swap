@@ -6,13 +6,13 @@
 /*   By: yikoubaz <yikoubaz@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/16 06:59:17 by yikoubaz          #+#    #+#             */
-/*   Updated: 2025/10/30 15:57:26 by yikoubaz         ###   ########.fr       */
+/*   Updated: 2026/02/01 16:14:53 by yikoubaz         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-char	*ft_strchr(const char *s, int c)
+char	*ft_strchr(char *s, int c)
 {
 	unsigned int	i;
 	char			cc;

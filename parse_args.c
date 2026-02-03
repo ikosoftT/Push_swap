@@ -6,7 +6,7 @@
 /*   By: yikoubaz <yikoubaz@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/01/15 22:50:59 by yikoubaz          #+#    #+#             */
-/*   Updated: 2026/01/26 06:51:15 by yikoubaz         ###   ########.fr       */
+/*   Updated: 2026/01/31 15:16:39 by yikoubaz         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -22,7 +22,7 @@ char	**parse_args(int argc, char **argv)
 		ft_err_exit();
 	one_str = join_all(argc, argv);
 	spl = ft_split(one_str, ' ');
-	if (!spl || !*spl)
+	if (!spl)
 	{
 		free(one_str);
 		free_list(spl);
