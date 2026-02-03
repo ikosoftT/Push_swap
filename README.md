@@ -1,21 +1,38 @@
 *this project has been created as part
 of the 42 curriculum by yikoubaz*
 
-# push_swap
 
-## Resources
-
-* **Turk Algorithm – Explained in 6 Steps**
-  [https://pure-forest.medium.com/push-swap-turk-algorithm-explained-in-6-steps-4c6650a458c0](https://pure-forest.medium.com/push-swap-turk-algorithm-explained-in-6-steps-4c6650a458c0)
-<img src = "https://miro.medium.com/v2/resize:fit:1400/format:webp/1*Iji-cUJbgJ1BRmLjT9Qqkw.png">
-* **Push Swap — A Journey to Find the Most Efficient Algorithm**
-  [https://pure-forest.medium.com/push-swap-turk-algorithm-explained-in-6-steps-4c6650a458c0](https://pure-forest.medium.com/push-swap-turk-algorithm-explained-in-6-steps-4c6650a458c0)
-
-<img src = "https://miro.medium.com/v2/resize:fit:1100/format:webp/1*5zYs22bADMYQvT3o4Ef_8g.png"> 
-
+# Instractions
+### 1 - Clone the Project.
+```
+./Run
+1 - git clone <repo_link> .
+2 - cd Push_swap
+3 - run 'make' to run Mandatory part
+4 - run 'make bonus' bonus part
+```
+### 2 - Programme testing (Mandatory Part)
+```
+1 - ./push_swap [give numbers] like => 3 4 5 6 -9
+2 - [output] = instractions to sort the [Gived nums].
+-----------------
+3 - rra
+```
+### 3 - Programme testing (Bonus Part)
+---
+here You enter Numbers, then the instarctions,
+the programme `checks if they sort correctly` if yes `OK` will printed Out
+else `KO` wil be printed Out.
 ---
 
-# Description — Explanations (By Me)
+```
+1 - ./push_swap [give numbers] like => 3 4 5 6 -9
+2 - [output] = instractions to sort the [Gived nums].
+-----------------
+3 - rra
+```
+
+# Description
 
 ## What Is push_swap?
 
@@ -219,17 +236,19 @@ Now let's See the Logical steps :
 ### Explaintation 
 
 ---
-> Indexing a stack its a function that set an index for Each Node inthat stack
+Indexing a stack its a function that set an index for Each Node inthat stack
 But How it works ?  
 so first i have a function named `Index_stack(t_list **stack)` wich is accept as param a stackList.
 <br>
-> First Copy all Nodes Values to an int arr;
-> then Sort that arr using `Bubble Sort`
-> after that , Re-assing index for each node with the corret position. cause each node value get compared with the value in the `Sorted arr` so in exmpl
+ First Copy all Nodes Values to an int arr;
+ then Sort that arr using `Bubble Sort`
+ after that , Re-assing index for each node with the corret position. cause each node value get compared with the value in the `Sorted arr` so in exmpl
 i have stack [4,2,35];
 I Copy them into an arr [4,2,35];
 2 - sort them > [2,4,35] <br>
-> Next Move :  <b>Re-assging</b> so i check 
+Next Move :  <b>Re-assging</b> so i check
+---
+
 ```c 
 int main(void)
 {
@@ -282,7 +301,6 @@ void	ft_assign_index_to_each_node(int *sorted_arr, int size, t_list **stack)
 }
 
 ```
-
 ---
 ##  2 - Set_target_node
 ### Explaintation
@@ -471,7 +489,14 @@ void	ft_sort_large(t_list **a, t_list **b)
 }
 
 ```
+# Resources and How AI was Used to solve the Project.
+## Articles Src : 
+1 - <a href = "https://pure-forest.medium.com/push-swap-turk-algorithm-explained-in-6-steps-4c6650a458c0">Turk Algorithm in 6 steps.</a> 
 
-<p>Everthing Wrote By Love and Passion by <b>yikoubaz</b>@student.1337.ma</p>
+2 - <a href = "https://medium.com/@jamierobertdawson/push-swap-the-least-amount-of-moves-with-two-stacks-d1e76a71789a">Journey To Find Most Powerful Algorithm.</a>
+
+<b>No AI. used in this project.</b>
+
+<p>Everthing Writtne By Love and Passion by <b>yikoubaz</b>@student.1337.ma</p>
 
 ---
