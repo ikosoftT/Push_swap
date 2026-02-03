@@ -26,10 +26,15 @@ else `KO` wil be printed Out.
 ---
 
 ```
-1 - ./push_swap [give numbers] like => 3 4 5 6 -9
+1 - ./checker [give numbers] like => 3 4 5 6 -9
+rra
+sa
+"Note : ctrl + D" to close Reading.
 2 - [output] = instractions to sort the [Gived nums].
 -----------------
-3 - rra
+OK
+or 
+KO
 ```
 
 # Description
